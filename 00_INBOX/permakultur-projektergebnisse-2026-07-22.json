@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0.0",
+  "document_type": "project_knowledge_inbox",
+  "project": {
+    "name": "Permakultur-App und Beetplaner",
+    "repository": "JonKater/Permakultur-Beetplaner",
+    "default_branch": "master",
+    "generated_at": "2026-07-22",
+    "language": "de",
+    "status": "unprocessed",
+    "purpose": "Konsolidierter Wissens- und Übergabeinput für Codex bzw. eine IDE. Inhalte prüfen, normalisieren, deduplizieren und anschließend in die dauerhafte Projektstruktur überführen."
+  },
+  "provenance": {
+    "source": "Geteilte ChatGPT-Projektunterhaltungen im Projekt Permakultur-App und Beetplaner",
+    "coverage": "Im Projektkontext sichtbare Ergebnisse und Entscheidungen bis 2026-07-22",
+    "limitations": [
+      "Kein wortgetreuer Export aller vollständigen Chats.",
+      "Pflanzenbestimmungen aus Fotos sind Arbeitsdiagnosen und müssen bei sicherheitskritischer Nutzung erneut validiert werden.",
+      "Medizinische, veterinärmedizinische und rechtliche Aussagen gelten nicht als freigegebene Fachdaten.",
+      "Einzelne Saatgutnamen können durch Spracheingabe fehlerhaft transkribiert sein."
+    ]
+  },
+  "repository_baseline": {
+    "stack": ["Vite", "React", "TypeScript"],
+    "current_features": [
+      "Änderbares Beetraster",
+      "Beetmaße, Standort und Notizen",
+      "Lokale Speicherung im Browser",
+      "JSON-Export und Druckansicht",
+      "Pflanzenpalette mit zunächst 12 Pflanzen",
+      "Beispielbeet",
+      "Mischkultur-Score",
+      "Saisonkalender mit Monatsfilter"
+    ],
+    "known_next_steps": [
+      "Standort, Frostzone, Licht, Wasserbedarf und Bodenart je Beet",
+      "Aussaat-, Pflanz- und Ernteaufgaben als Monatsliste",
+      "Notizen je Pflanze und Saison",
+      "Vorjahresbelegung, Fruchtfolge und Zehrerklassen",
+      "Mobile Bedienung, Undo/Redo und Pflanzensuche",
+      "Mehr DACH-Pflanzen",
+      "Quellen und Erfahrungswerte getrennt kennzeichnen",
+      "Warnungen vor problematischen Fruchtfolgen"
+    ]
+  },
+  "vision": [
+    "Praxisnaher Beet- und Gartenplaner für einen realen Kleingarten in Torgelow, Mecklenburg-Vorpommern.",
+    "Permakulturelle Gesamtplanung statt ausschließlich rechteckiger Einzelbeete.",
+    "Erhalt und Integration nützlicher vorhandener Vegetation.",
+    "Unterstützung geschwungener Wege, Zonen, Mikroklimata, Wasserflüsse und mehrschichtiger Pflanzsysteme.",
+    "File-first- und Inbox-basierter Agentenworkflow nach GTD-Grundsätzen."
+  ],
+  "design_principles": [
+    "Beobachten vor Eingreifen",
+    "Möglichst kleine wirksame Interventionen",
+    "Boden bedeckt halten",
+    "Biomasse möglichst vor Ort nutzen",
+    "Nützliche Wildpflanzen erhalten und problematische Bestände kontrollieren",
+    "Funktionen und Wechselwirkungen einer Pflanze statt bloßer Kategorie Unkraut abbilden",
+    "Unsicherheit und Evidenzgrad explizit speichern"
+  ],
+  "garden_context": {
+    "location": "Torgelow, Mecklenburg-Vorpommern, Deutschland",
+    "property_type": "Kleingarten",
+    "history": "Vom Vorbesitz übernommen; die bisherige Mustergarten-Gestaltung entspricht noch nicht der gewünschten permakulturellen Vision.",
+    "observations": [
+      "Viele gerade, rechteckige und feldartige Flächen.",
+      "Steinweg und Nutzbereiche sollen teilweise durch geschwungene Pfade und organische Formen ersetzt werden.",
+      "Laube und angebaute Schuppenteile teilen den Garten räumlich.",
+      "Der Garten besitzt bereits Potenzial als Lebensraum und Nahrungsangebot für Insekten und Kleintiere.",
+      "Metallzaun überwiegend grün; für den östlichen Eingangsbereich wurden Moos- oder Salbeigrün diskutiert."
+    ],
+    "management_strategy": [
+      "Nicht pauschal alles ausreißen.",
+      "Problematische Pflanzen möglichst vor Samenreife entfernen.",
+      "Bei vielen krautigen Pflanzen Abschneiden statt vollständigem Wurzelausreißen erwägen, sofern keine konkrete Gegenanzeige besteht.",
+      "Samenstände, giftige Pflanzenteile und stark ausbreitungsfähige Rhizome nicht unkritisch als Mulch verteilen.",
+      "Weiches, samenfreies organisches Material als Flächenmulch nutzen.",
+      "Hackschnitzel eher für Wege, Gehölzränder und langfristige Bodenbedeckung einsetzen.",
+      "Gründüngung gezielt für offene Flächen und bestimmte Bodenfunktionen einsetzen."
+    ]
+  },
+  "plants": [
+    {
+      "common_name": "Kanadisches Berufkraut",
+      "scientific_name": "Conyza canadensis",
+      "aliases": ["Horseweed"],
+      "status": "häufig/problematisch",
+      "action": "Vor Samenreife entfernen oder abschneiden; Aussamung verhindern.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Kanadische Goldrute",
+      "scientific_name": "Solidago canadensis",
+      "status": "stark ausbreitungsfähig",
+      "action": "Bestand begrenzen; Insektenwert gegen Ausbreitungsrisiko abwägen.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Brennnessel",
+      "scientific_name": "Urtica dioica",
+      "status": "nützlich, lokal dominierend",
+      "action": "Teilbestände für Biodiversität und Biomasse erhalten, Überschuss kontrollieren.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Ampfer",
+      "scientific_name": "Rumex spp.",
+      "status": "kontrollbedürftig",
+      "action": "Samenbildung verhindern; Wurzelstrategie beachten.",
+      "confidence": "mittel"
+    },
+    {
+      "common_name": "Disteln",
+      "scientific_name": null,
+      "status": "kontrollbedürftig",
+      "action": "Vor Samenreife reduzieren; einzelne ökologische Funktionen berücksichtigen.",
+      "confidence": "mittel"
+    },
+    {
+      "common_name": "Nachtschatten mit Beeren",
+      "scientific_name": "Solanum spp.",
+      "status": "potenziell giftig/Bestimmung unsicher",
+      "action": "Nicht verzehren; vorsichtig entfernen und exakt bestimmen.",
+      "confidence": "niedrig"
+    },
+    {
+      "common_name": "Weißer Senf",
+      "scientific_name": "Sinapis alba",
+      "status": "Gründüngung",
+      "action": "Vor Samenreife schneiden, sofern keine Selbstaussaat gewünscht ist.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Phacelia",
+      "scientific_name": "Phacelia tanacetifolia",
+      "status": "erhaltenswert/Gründüngung/Insektenpflanze",
+      "action": "Gezielt als Blüh- und Bodenpflanze einsetzen.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Rotklee",
+      "scientific_name": "Trifolium pratense",
+      "status": "erhaltenswert/Leguminose",
+      "action": "Als Bodenbedecker und Stickstoffsammler nutzen.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Rudbeckie",
+      "scientific_name": "Rudbeckia spp.",
+      "status": "erhaltenswert",
+      "action": "Als Zier- und Insektenpflanze erhalten.",
+      "confidence": "mittel"
+    },
+    {
+      "common_name": "Löwenmäulchen",
+      "scientific_name": "Antirrhinum majus",
+      "status": "erhaltenswert",
+      "action": "Erhalten.",
+      "confidence": "mittel"
+    },
+    {
+      "common_name": "Mangold",
+      "scientific_name": "Beta vulgaris subsp. vulgaris",
+      "status": "mögliche Fotoidentifikation",
+      "action": "Vor Nutzung sicher bestimmen.",
+      "confidence": "niedrig"
+    },
+    {
+      "common_name": "Porree",
+      "scientific_name": "Allium porrum",
+      "status": "erhaltene Nutzpflanze",
+      "action": "In Mischkultur integrieren; Standort und Pflanzabstand dokumentieren.",
+      "confidence": "mittel"
+    },
+    {
+      "common_name": "Mais",
+      "scientific_name": "Zea mays",
+      "status": "zwei erhaltene Pflanzen",
+      "action": "Sonnig, nährstoffreich und windgeschützt pflanzen; Bestäubung berücksichtigen.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Tomate",
+      "scientific_name": "Solanum lycopersicum",
+      "status": "bereits gepflanzt",
+      "action": "Sonnen-, Regen-, Luft- und Abstandssituation als reale Standortdaten erfassen.",
+      "confidence": "hoch"
+    },
+    {
+      "common_name": "Wasserpflanzen / mögliche Wasserlilien",
+      "scientific_name": null,
+      "status": "Fotoidentifikation offen",
+      "action": "Exakte Artbestimmung anhand von Blüte, Blattansatz und Wuchsform nachholen.",
+      "confidence": "niedrig"
+    }
+  ],
+  "seed_inventory": {
+    "items": [
+      {"name": "Thymian", "type": "mehrjährig"},
+      {"name": "Kopfsalat Attraktion", "type": "Gemüse"},
+      {"name": "Zier- und Speisekürbis Spezialmischung", "varieties": ["Jack Be Little", "Sweet Dumpling", "unbestätigt: Mararo/ähnliche Transkription", "Nova", "Baby Boo"]},
+      {"name": "Sonnenblume Herbstschönheit", "type": "Blüh- und Nutzpflanze"},
+      {"name": "Zucchini Terminator", "type": "Gemüse"},
+      {"name": "Weitere Zucchini-Sorte", "type": "Name unvollständig"},
+      {"name": "Weißer Senf", "type": "Gründüngung"},
+      {"name": "Phacelia", "type": "Gründüngung/Insektenpflanze"},
+      {"name": "Rotklee", "type": "Leguminose/Gründüngung"}
+    ],
+    "next_action": "Mit Packungsfotos und der früheren vollständigen Saatgutliste abgleichen; Namen normalisieren und Dubletten entfernen."
+  },
+  "permaculture_layers": [
+    {"layer": "Kronenschicht", "examples": ["große Obst- und Nussbäume"], "functions": ["Schatten", "Windschutz", "Biomasse", "Habitat"]},
+    {"layer": "Niedrige Baumschicht", "examples": ["kleine Obstbäume"], "functions": ["Ertrag", "Mikroklima", "vertikale Struktur"]},
+    {"layer": "Strauchschicht", "examples": ["Beerensträucher"], "functions": ["Ertrag", "Nist- und Deckungsraum"]},
+    {"layer": "Krautschicht", "examples": ["Gemüse", "Kräuter", "Stauden"], "functions": ["Ertrag", "Blüte", "Nährstoffdynamik"]},
+    {"layer": "Bodendeckerschicht", "examples": ["Klee", "kriechende Kräuter"], "functions": ["Verdunstungsschutz", "Unkrautunterdrückung", "Bodenleben"]},
+    {"layer": "Wurzelschicht", "examples": ["Tiefwurzler", "Flachwurzler", "Wurzelgemüse"], "functions": ["Nährstofferschließung", "Bodenlockerung", "unterirdische Nischen"]},
+    {"layer": "Kletter- und Rankpflanzen", "examples": ["Bohnen", "Erbsen", "Reben"], "functions": ["vertikale Raumnutzung", "Ertrag", "teilweise Stickstoffbindung"]}
+  ],
+  "app_data_requirements": [
+    "Eine Pflanze kann mehreren Schichten und Funktionen zugeordnet sein.",
+    "Wurzeltiefe und Wurzelarchitektur getrennt modellieren.",
+    "Wasserbedarf, Lichtbedarf, Bodenpräferenz, Wuchshöhe, Breite und Lebensdauer erfassen.",
+    "Ökologische Funktionen wie Stickstoffbindung, Bestäuberwert, Biomasse, Schädlingslenkung und Habitat erfassen.",
+    "Bestimmungsstatus, Evidenzgrad und Quellenstatus pro Datensatz speichern."
+  ],
+  "workflow_architecture": {
+    "method": "GTD + Second Brain + Agent Architecture as Folders",
+    "principles": [
+      "File-first statt komplexem Agentenframework.",
+      "Inbox regelmäßig leeren und jedes Element klären.",
+      "Ordner bilden harte Grenzen und zugleich Arbeitsumgebungen für Agenten.",
+      "Rohdaten bleiben nachvollziehbar; verarbeitete Erkenntnisse erhalten Zielort, Status und Herkunft.",
+      "Codex soll aus klaren Dateien und Issues weiterarbeiten können."
+    ],
+    "suggested_root_structure": ["00_INBOX/", "01_PROJECTS/", "02_AREAS/", "03_RESOURCES/", "04_ARCHIVE/"],
+    "inbox_states": ["unprocessed", "clarified", "validated", "deduplicated", "routed", "archived"]
+  },
+  "backlog": [
+    {
+      "id": "PKB-001",
+      "title": "Domänenmodell für Pflanzen und ökologische Funktionen erweitern",
+      "priority": "high",
+      "acceptance_criteria": [
+        "Schichten, Wurzelprofil, Zehrerklasse, Lebensdauer und Funktionen sind strukturierte Felder.",
+        "Evidenzgrad und Quellenstatus sind speicherbar.",
+        "Datenmodell bleibt JSON-exportierbar."
+      ]
+    },
+    {
+      "id": "PKB-002",
+      "title": "Realen Garten als Gesamtfläche modellieren",
+      "priority": "high",
+      "acceptance_criteria": [
+        "Laube, Schuppen, Zaun, Wege, Wasserflächen und Pflanzzonen sind abbildbar.",
+        "Organische Flächen sind nicht auf ein rechteckiges Raster beschränkt.",
+        "Fotos und Beobachtungen lassen sich räumlich zuordnen."
+      ]
+    },
+    {
+      "id": "PKB-003",
+      "title": "Bestandsaufnahme und Pflanzenentscheidungen integrieren",
+      "priority": "high",
+      "acceptance_criteria": [
+        "Pflanzen können als erhalten, beobachten, begrenzen oder entfernen markiert werden.",
+        "Begründung, Unsicherheit, Foto und Datum werden gespeichert.",
+        "Samenreife und Ausbreitungsrisiko können Warnungen auslösen."
+      ]
+    },
+    {
+      "id": "PKB-004",
+      "title": "GTD-Inbox-Verarbeitung automatisieren",
+      "priority": "high",
+      "acceptance_criteria": [
+        "JSON-Inboxdateien werden validiert.",
+        "Neue Erkenntnisse werden dedupliziert und Zielbereichen vorgeschlagen.",
+        "Es entsteht ein prüfbarer Änderungsplan oder Pull Request.",
+        "Rohinput wird nach erfolgreicher Verarbeitung archiviert, nicht gelöscht."
+      ]
+    },
+    {
+      "id": "PKB-005",
+      "title": "Saatgut- und Pflanzeninventar vervollständigen",
+      "priority": "medium"
+    },
+    {
+      "id": "PKB-006",
+      "title": "Pflegeentscheidungen nach minimaler Intervention modellieren",
+      "priority": "medium"
+    }
+  ],
+  "open_questions": [
+    "Wie sieht die vollständige verbindliche Root-Ordnerstruktur aus?",
+    "Soll 00_INBOX dauerhaft der technische Name sein oder später Inbox?",
+    "Welche früheren Chats oder NotebookLM-Dokumente sollen zusätzlich wortgetreu importiert werden?",
+    "Welche Pflanzenbestimmungen sind inzwischen bestätigt?",
+    "Wie lauten alle Saatgutsorten exakt laut Packung?",
+    "Welche Gartenmaße, Nordausrichtung, Bodenwerte und Wasserquellen sind gesichert?",
+    "Welche Vorgaben der konkreten Kleingartensatzung müssen als Constraints erscheinen?"
+  ],
+  "codex_handoff": {
+    "instruction": "Diese Datei als unbestätigten Inbox-Input verarbeiten. Fachliche Aussagen nicht stillschweigend verändern. Zuerst einen nachvollziehbaren Importplan erstellen.",
+    "recommended_sequence": [
+      "JSON und Datenqualität prüfen.",
+      "Repository-Struktur analysieren und bestehende Modelle gegen den Input mappen.",
+      "Dubletten und Konflikte markieren.",
+      "Dauerhafte Wissensdateien, Datenmodelle und Issues vorschlagen.",
+      "High-Priority-Backlog in kleine testbare Arbeitspakete zerlegen.",
+      "Nur bestätigte Änderungen implementieren oder einen Draft-PR anlegen."
+    ],
+    "definition_of_done": [
+      "Herkunft erhalten",
+      "Unsicherheiten sichtbar",
+      "Zielort festgelegt",
+      "Dubletten behandelt",
+      "Validierung dokumentiert",
+      "Nachfolgeaktion oder Archivstatus gesetzt"
+    ]
+  }
+}
