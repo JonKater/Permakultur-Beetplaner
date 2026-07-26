@@ -1,5 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
-import { companionRules, defaultPlan, exampleCells, monthsShort, plantById, plants } from "./data";
+import {
+  canonicalPlantId,
+  companionRules,
+  defaultPlan,
+  exampleCells,
+  monthsShort,
+  plantById,
+  plants,
+  searchPlants,
+} from "./data";
 import type { BedPlan, CompanionRule, PairResult, Plant, PlantId, Polarity } from "./types";
 
 const STORAGE_KEY = "permakultur-beetplaner:v1";
@@ -44,7 +53,10 @@ function normalizePlan(plan: BedPlan): BedPlan {
   const size = plan.cols * plan.rows;
   return {
     ...plan,
-    cells: [...plan.cells.slice(0, size), ...new Array(Math.max(0, size - plan.cells.length)).fill(null)],
+    cells: [
+      ...plan.cells.slice(0, size).map((plantId) => (plantId ? canonicalPlantId(plantId) : null)),
+      ...new Array(Math.max(0, size - plan.cells.length)).fill(null),
+    ],
   };
 }
 
@@ -131,11 +143,7 @@ function App() {
 
   const analysis = useMemo(() => analyze(plan.cells, plan.cols), [plan.cells, plan.cols]);
   const plantedIds = useMemo(() => [...new Set(plan.cells.filter(Boolean))] as PlantId[], [plan.cells]);
-  const filteredPlants = useMemo(() => {
-    const query = search.trim().toLowerCase();
-    if (!query) return plants;
-    return plants.filter((plant) => `${plant.name} ${plant.familie} ${plant.rolle.join(" ")}`.toLowerCase().includes(query));
-  }, [search]);
+  const filteredPlants = useMemo(() => searchPlants(search), [search]);
   const cellArea = ((plan.widthMeters * plan.depthMeters) / (plan.cols * plan.rows)).toFixed(2);
 
   function updatePlan(patch: Partial<BedPlan>) {

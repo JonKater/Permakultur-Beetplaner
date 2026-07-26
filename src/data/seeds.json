@@ -1,0 +1,94 @@
+[
+  {
+    "id": "seed-thymian",
+    "name": "Thymian",
+    "plantId": "thymian",
+    "category": "herb",
+    "varieties": [],
+    "verified": true,
+    "note": "Mehrjährig."
+  },
+  {
+    "id": "seed-kopfsalat-attraktion",
+    "name": "Kopfsalat Attraktion",
+    "plantId": "salat",
+    "category": "vegetable",
+    "varieties": [
+      "Attraktion"
+    ],
+    "verified": true,
+    "note": ""
+  },
+  {
+    "id": "seed-kuerbis-mischung",
+    "name": "Zier- und Speisekürbis Spezialmischung",
+    "plantId": "kuerbis",
+    "category": "vegetable",
+    "varieties": [
+      "Jack Be Little",
+      "Sweet Dumpling",
+      "Nova",
+      "Baby Boo"
+    ],
+    "verified": false,
+    "note": "Eine weitere Sorte unbestätigt: Transkription 'Mararo' oder ähnlich. Mit Packungsfoto abgleichen."
+  },
+  {
+    "id": "seed-sonnenblume-herbstschoenheit",
+    "name": "Sonnenblume Herbstschönheit",
+    "plantId": "sonnenblume",
+    "category": "flower",
+    "varieties": [
+      "Herbstschönheit"
+    ],
+    "verified": true,
+    "note": ""
+  },
+  {
+    "id": "seed-zucchini-terminator",
+    "name": "Zucchini Terminator",
+    "plantId": "zucchini",
+    "category": "vegetable",
+    "varieties": [
+      "Terminator"
+    ],
+    "verified": true,
+    "note": ""
+  },
+  {
+    "id": "seed-zucchini-unbekannt",
+    "name": "Weitere Zucchini-Sorte",
+    "plantId": "zucchini",
+    "category": "vegetable",
+    "varieties": [],
+    "verified": false,
+    "note": "Sortenname unvollständig."
+  },
+  {
+    "id": "seed-weisser-senf",
+    "name": "Weißer Senf",
+    "plantId": "weisser-senf",
+    "category": "green-manure",
+    "varieties": [],
+    "verified": true,
+    "note": ""
+  },
+  {
+    "id": "seed-phacelia",
+    "name": "Phacelia",
+    "plantId": "phacelia",
+    "category": "green-manure",
+    "varieties": [],
+    "verified": true,
+    "note": ""
+  },
+  {
+    "id": "seed-rotklee",
+    "name": "Rotklee",
+    "plantId": "rotklee",
+    "category": "green-manure",
+    "varieties": [],
+    "verified": true,
+    "note": ""
+  }
+]

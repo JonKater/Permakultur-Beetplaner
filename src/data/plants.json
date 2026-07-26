@@ -1,0 +1,2699 @@
+[
+  {
+    "id": "tomate",
+    "names": {
+      "de": "Tomate",
+      "scientific": "Solanum lycopersicum",
+      "aliases": []
+    },
+    "family": "Nachtschattengewächse",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "edible-yield"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos",
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        120,
+        200
+      ],
+      "width": [
+        40,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "sowOutdoor": [],
+      "plant": [
+        5
+      ],
+      "harvest": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Erst nach den Eisheiligen ins Freiland."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Sonnenhungrig und regenempfindlich an den Blättern. Profitiert von windgeschützter Lage und gleichmäßiger Wassergabe."
+  },
+  {
+    "id": "basilikum",
+    "names": {
+      "de": "Basilikum",
+      "scientific": "Ocimum basilicum",
+      "aliases": []
+    },
+    "family": "Lippenblütler",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage",
+      "pest-confusion"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        25,
+        50
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "sowOutdoor": [
+        5,
+        6
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Frostempfindlich, warme Nächte abwarten."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Aromatischer Wärmeliebhaber. Passt klimatisch sehr gut zu Tomaten und bringt Blüten für Nützlinge."
+  },
+  {
+    "id": "moehren",
+    "names": {
+      "de": "Möhren",
+      "scientific": "Daucus carota subsp. sativus",
+      "aliases": []
+    },
+    "family": "Doldenblütler",
+    "status": "crop",
+    "lifespan": "biennial",
+    "layers": [
+      "rhizosphere"
+    ],
+    "functions": [
+      "edible-yield",
+      "soil-loosening"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "deep",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "sandig",
+        "steinfrei",
+        "locker"
+      ]
+    },
+    "size": {
+      "height": [
+        20,
+        40
+      ],
+      "width": [
+        10,
+        15
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "plant": [],
+      "harvest": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "Frühe Sätze ab März unter Vlies, späte Sätze für Lager."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Lockere, steinfreie Böden bevorzugt. Zwiebel- oder Lauchpartner helfen gegen die Möhrenfliege."
+  },
+  {
+    "id": "zwiebeln",
+    "names": {
+      "de": "Zwiebeln",
+      "scientific": "Allium cepa",
+      "aliases": []
+    },
+    "family": "Lauchgewächse",
+    "status": "crop",
+    "lifespan": "biennial",
+    "layers": [
+      "rhizosphere"
+    ],
+    "functions": [
+      "edible-yield",
+      "pest-confusion"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "bulb"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        50
+      ],
+      "width": [
+        10,
+        15
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        3,
+        4
+      ],
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ],
+      "note": "Steckzwiebeln im Frühjahr, Saatzwiebeln früher."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Steckzwiebeln zeitig ins Beet. Der Geruch verwirrt Möhrenfliege und einige Blattschädlinge."
+  },
+  {
+    "id": "bohnen",
+    "names": {
+      "de": "Bohnen",
+      "scientific": "Phaseolus vulgaris",
+      "aliases": []
+    },
+    "family": "Hülsenfrüchtler",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb",
+      "vine"
+    ],
+    "functions": [
+      "edible-yield",
+      "nitrogen-fixing",
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        40,
+        250
+      ],
+      "width": [
+        25,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        5,
+        6,
+        7
+      ],
+      "plant": [],
+      "harvest": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Aussaat erst, wenn der Boden warm ist."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Knöllchenbakterien fixieren Luftstickstoff und verbessern den Boden für Folgekulturen."
+  },
+  {
+    "id": "kuerbis",
+    "names": {
+      "de": "Kürbis",
+      "scientific": "Cucurbita spp.",
+      "aliases": []
+    },
+    "family": "Kürbisgewächse",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "groundcover",
+      "vine"
+    ],
+    "functions": [
+      "edible-yield",
+      "ground-cover",
+      "biomass"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "high",
+      "soil": [
+        "humos",
+        "nährstoffreich"
+      ]
+    },
+    "size": {
+      "height": [
+        40,
+        60
+      ],
+      "width": [
+        150,
+        300
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        4
+      ],
+      "sowOutdoor": [],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        9,
+        10
+      ],
+      "note": "Frostempfindlich. Volle Sonne, viel Kompost."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Beschattet mit großen Blättern den Boden, hält ihn feucht und unkrautfrei. Braucht viel Platz und Kompost."
+  },
+  {
+    "id": "zucchini",
+    "names": {
+      "de": "Zucchini",
+      "scientific": "Cucurbita pepo",
+      "aliases": []
+    },
+    "family": "Kürbisgewächse",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb",
+      "groundcover"
+    ],
+    "functions": [
+      "edible-yield",
+      "ground-cover"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "high",
+      "soil": [
+        "humos",
+        "nährstoffreich"
+      ]
+    },
+    "size": {
+      "height": [
+        60,
+        90
+      ],
+      "width": [
+        80,
+        120
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        4
+      ],
+      "sowOutdoor": [
+        5,
+        6
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Regelmäßig jung ernten, dann setzt die Pflanze ständig neue Früchte an."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Sehr ertragreich und unkompliziert. Braucht Wärme, nährstoffreichen Boden und eine gemulchte, feuchte Basis."
+  },
+  {
+    "id": "rote-bete",
+    "names": {
+      "de": "Rote Bete",
+      "scientific": "Beta vulgaris subsp. vulgaris",
+      "aliases": []
+    },
+    "family": "Fuchsschwanzgewächse",
+    "status": "crop",
+    "lifespan": "biennial",
+    "layers": [
+      "rhizosphere",
+      "herb"
+    ],
+    "functions": [
+      "edible-yield"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "locker"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        40
+      ],
+      "width": [
+        20,
+        25
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "plant": [],
+      "harvest": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "Nicht zu eng stehen lassen; junge Blätter können laufend mitgeerntet werden."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Robuste Knolle für Einsteiger. Kommt mit kühleren Phasen zurecht und liefert essbare Blätter plus lagerfähige Knollen."
+  },
+  {
+    "id": "kartoffeln",
+    "names": {
+      "de": "Kartoffeln",
+      "scientific": "Solanum tuberosum",
+      "aliases": []
+    },
+    "family": "Nachtschattengewächse",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb",
+      "rhizosphere"
+    ],
+    "functions": [
+      "edible-yield",
+      "soil-loosening"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "medium",
+      "architecture": "tuber"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "locker",
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        50,
+        80
+      ],
+      "width": [
+        40,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [
+        4,
+        5
+      ],
+      "harvest": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Vorgekeimte Knollen legen und später anhäufeln; Tomatennachbarschaft wegen gleicher Familie meiden."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Pflegeleicht, robust und sehr sättigend. Lockert den Boden beim Anhäufeln und eignet sich gut zur Beet-Erschließung."
+  },
+  {
+    "id": "mangold",
+    "names": {
+      "de": "Mangold",
+      "scientific": "Beta vulgaris subsp. vulgaris",
+      "aliases": []
+    },
+    "family": "Fuchsschwanzgewächse",
+    "status": "crop",
+    "lifespan": "biennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "edible-yield"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        40,
+        60
+      ],
+      "width": [
+        30,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "plant": [
+        5,
+        6,
+        7
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "Außenblätter schneiden statt die ganze Pflanze zu ziehen."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Schnitt- und Blattgemüse mit langer Erntezeit. Außenblätter ernten, das Herz stehen lassen, dann treibt er wieder nach."
+  },
+  {
+    "id": "salat",
+    "names": {
+      "de": "Salate",
+      "scientific": "Lactuca sativa",
+      "aliases": []
+    },
+    "family": "Korbblütler",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb",
+      "groundcover"
+    ],
+    "functions": [
+      "edible-yield",
+      "ground-cover"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        15,
+        30
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "plant": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "In kleinen Sätzen nachsäen; im Hochsommer schossfeste Sorten wählen."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Schnelle Kultur für Lücken im Beet. Pflück- und Schnittsalate lassen sich mehrfach beernten und beschatten den Boden früh."
+  },
+  {
+    "id": "radieschen",
+    "names": {
+      "de": "Radieschen",
+      "scientific": "Raphanus sativus var. sativus",
+      "aliases": []
+    },
+    "family": "Kreuzblütler",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "rhizosphere"
+    ],
+    "functions": [
+      "edible-yield"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "locker"
+      ]
+    },
+    "size": {
+      "height": [
+        10,
+        20
+      ],
+      "width": [
+        5,
+        10
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "plant": [],
+      "harvest": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Gleichmäßig feucht halten; nach 4 bis 6 Wochen ernten, bevor sie holzig werden."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Sehr schnelle und sichere Ernte. Ideal zum Markieren langsamer Saatreihen und für freie Plätze zwischen Jungpflanzen."
+  },
+  {
+    "id": "mais",
+    "names": {
+      "de": "Mais",
+      "scientific": "Zea mays",
+      "aliases": []
+    },
+    "family": "Süßgräser",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "edible-yield",
+      "trellis",
+      "windbreak",
+      "biomass"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "nährstoffreich"
+      ]
+    },
+    "size": {
+      "height": [
+        150,
+        250
+      ],
+      "width": [
+        30,
+        50
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        4
+      ],
+      "sowOutdoor": [
+        5
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        8,
+        9,
+        10
+      ],
+      "note": "Im Block pflanzen für die Windbestäubung."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Klassische Rankhilfe für Stangenbohnen in der Drei-Schwestern-Mischkultur. In Blöcken pflanzen."
+  },
+  {
+    "id": "knoblauch",
+    "names": {
+      "de": "Knoblauch",
+      "scientific": "Allium sativum",
+      "aliases": []
+    },
+    "family": "Lauchgewächse",
+    "status": "crop",
+    "lifespan": "perennial",
+    "layers": [
+      "rhizosphere"
+    ],
+    "functions": [
+      "edible-yield",
+      "pest-confusion"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "bulb"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        60
+      ],
+      "width": [
+        10,
+        15
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [
+        3,
+        10,
+        11
+      ],
+      "harvest": [
+        7,
+        8
+      ],
+      "note": "Herbstpflanzung bringt höhere Erträge als Frühjahr."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Im Herbst gesteckt und winterhart. Wirkt durch ätherische Öle abschreckend auf einige Schädlinge."
+  },
+  {
+    "id": "erdbeeren",
+    "names": {
+      "de": "Erdbeeren",
+      "scientific": "Fragaria × ananassa",
+      "aliases": []
+    },
+    "family": "Rosengewächse",
+    "status": "crop",
+    "lifespan": "perennial",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "edible-yield",
+      "ground-cover",
+      "pollinator-forage"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        15,
+        25
+      ],
+      "width": [
+        25,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "harvest": [
+        5,
+        6,
+        7
+      ],
+      "note": "Pflanzung Spätsommer für volle Ernte im Folgejahr."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Mehrjährig. Profitiert von Knoblauch- oder Zwiebel-Begleitung gegen Pilzdruck. Mulch hält Früchte sauber."
+  },
+  {
+    "id": "gurken",
+    "names": {
+      "de": "Gurken",
+      "scientific": "Cucumis sativus",
+      "aliases": []
+    },
+    "family": "Kürbisgewächse",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "vine",
+      "groundcover"
+    ],
+    "functions": [
+      "edible-yield"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "high",
+      "soil": [
+        "humos",
+        "nährstoffreich"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        200
+      ],
+      "width": [
+        40,
+        100
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        4
+      ],
+      "sowOutdoor": [
+        5,
+        6
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ],
+      "note": "Frostempfindlich, möglichst geschützt anbauen."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Wärme- und feuchtigkeitsliebend. Profitiert von Dill und Borretsch in der Nähe."
+  },
+  {
+    "id": "dill",
+    "names": {
+      "de": "Dill",
+      "scientific": "Anethum graveolens",
+      "aliases": []
+    },
+    "family": "Doldenblütler",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage",
+      "pest-confusion"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        60,
+        120
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plant": [],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Mehrere Sätze für stetige Ernte; gerne als Selbstaussaat."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Lockt Schwebfliegen und parasitische Wespen an. Verträgt sich nicht gut mit Möhren."
+  },
+  {
+    "id": "borretsch",
+    "names": {
+      "de": "Borretsch",
+      "scientific": "Borago officinalis",
+      "aliases": []
+    },
+    "family": "Raublattgewächse",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage",
+      "biomass",
+      "nutrient-mining",
+      "soil-loosening"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "deep",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "low",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        50,
+        80
+      ],
+      "width": [
+        30,
+        50
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "plant": [],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Sät sich gerne selbst aus – im Beet einplanen."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Tiefe Pfahlwurzel lockert den Boden. Blaue Blüten ziehen Hummeln und Bienen an."
+  },
+  {
+    "id": "kanadisches-berufkraut",
+    "names": {
+      "de": "Kanadisches Berufkraut",
+      "scientific": "Conyza canadensis",
+      "aliases": []
+    },
+    "family": "Korbblütler",
+    "status": "wild-manage",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        150
+      ],
+      "width": [
+        15,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "high",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Häufig und stark aussamend. Vor Samenreife entfernen oder abschneiden."
+  },
+  {
+    "id": "kanadische-goldrute",
+    "names": {
+      "de": "Kanadische Goldrute",
+      "scientific": "Solidago canadensis",
+      "aliases": []
+    },
+    "family": "Korbblütler",
+    "status": "wild-manage",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage",
+      "biomass"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "rhizome"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        100,
+        250
+      ],
+      "width": [
+        50,
+        100
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "high",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Stark ausbreitungsfähig über Rhizome. Insektenwert gegen Ausbreitungsrisiko abwägen."
+  },
+  {
+    "id": "brennnessel",
+    "names": {
+      "de": "Brennnessel",
+      "scientific": "Urtica dioica",
+      "aliases": []
+    },
+    "family": "Brennnesselgewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "biomass",
+      "habitat",
+      "nutrient-mining"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "medium",
+      "architecture": "rhizome"
+    },
+    "site": {
+      "light": [
+        "part-shade",
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "stickstoffreich"
+      ]
+    },
+    "size": {
+      "height": [
+        80,
+        180
+      ],
+      "width": [
+        40,
+        80
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "high",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Nützlich als Biomasse, Jauche und Raupenfutter. Teilbestände erhalten, Überschuss kontrollieren."
+  },
+  {
+    "id": "ampfer",
+    "names": {
+      "de": "Ampfer",
+      "scientific": "Rumex spp.",
+      "aliases": []
+    },
+    "family": "Knöterichgewächse",
+    "status": "wild-manage",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "nutrient-mining"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "deep",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "verdichtet"
+      ]
+    },
+    "size": {
+      "height": [
+        50,
+        120
+      ],
+      "width": [
+        30,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Tiefe Pfahlwurzel, treibt aus Wurzelresten neu aus. Samenbildung verhindern."
+  },
+  {
+    "id": "distel",
+    "names": {
+      "de": "Disteln",
+      "scientific": null,
+      "aliases": []
+    },
+    "family": "Korbblütler",
+    "status": "wild-manage",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage",
+      "habitat"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "deep",
+      "architecture": "rhizome"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        50,
+        150
+      ],
+      "width": [
+        30,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Vor Samenreife reduzieren; einzelne ökologische Funktionen als Insektenweide berücksichtigen."
+  },
+  {
+    "id": "nachtschatten-unbestimmt",
+    "names": {
+      "de": "Nachtschatten mit Beeren",
+      "scientific": "Solanum spp.",
+      "aliases": []
+    },
+    "family": "Nachtschattengewächse",
+    "status": "unknown",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": []
+    },
+    "size": {
+      "height": [
+        30,
+        100
+      ],
+      "width": [
+        20,
+        50
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "low",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Bestimmung offen, potenziell giftig. Nicht verzehren, vorsichtig entfernen und exakt bestimmen."
+  },
+  {
+    "id": "weisser-senf",
+    "names": {
+      "de": "Weißer Senf",
+      "scientific": "Sinapis alba",
+      "aliases": []
+    },
+    "family": "Kreuzblütler",
+    "status": "green-manure",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "biomass",
+      "pollinator-forage",
+      "soil-loosening"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        40,
+        100
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "plant": [],
+      "harvest": [],
+      "note": "Vor Samenreife schneiden, sofern keine Selbstaussaat gewünscht ist."
+    },
+    "evidence": {
+      "level": "high",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Schnelle Gründüngung. Kreuzblütler – nicht vor oder nach Kohl einsetzen."
+  },
+  {
+    "id": "phacelia",
+    "names": {
+      "de": "Phacelia",
+      "scientific": "Phacelia tanacetifolia",
+      "aliases": []
+    },
+    "family": "Raublattgewächse",
+    "status": "green-manure",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage",
+      "biomass",
+      "soil-loosening"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        40,
+        100
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plant": [],
+      "harvest": [],
+      "note": "Mit keiner Gemüsefamilie verwandt – überall in die Fruchtfolge einsetzbar."
+    },
+    "evidence": {
+      "level": "high",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Bienenweide und Bodenverbesserer. Gezielt als Blüh- und Bodenpflanze einsetzen."
+  },
+  {
+    "id": "rotklee",
+    "names": {
+      "de": "Rotklee",
+      "scientific": "Trifolium pratense",
+      "aliases": []
+    },
+    "family": "Hülsenfrüchtler",
+    "status": "green-manure",
+    "lifespan": "perennial",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "nitrogen-fixing",
+      "ground-cover",
+      "pollinator-forage",
+      "biomass"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "deep",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        20,
+        60
+      ],
+      "width": [
+        20,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plant": [],
+      "harvest": [],
+      "note": "Als Bodenbedecker und Stickstoffsammler nutzen."
+    },
+    "evidence": {
+      "level": "high",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Leguminose mit tiefer Wurzel. Bindet Stickstoff und hält den Boden bedeckt."
+  },
+  {
+    "id": "rudbeckie",
+    "names": {
+      "de": "Rudbeckie",
+      "scientific": "Rudbeckia spp.",
+      "aliases": []
+    },
+    "family": "Korbblütler",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage",
+      "habitat"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        50,
+        120
+      ],
+      "width": [
+        30,
+        50
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Als Zier- und Insektenpflanze erhalten. Späte Blüte für Bestäuber."
+  },
+  {
+    "id": "loewenmaeulchen",
+    "names": {
+      "de": "Löwenmäulchen",
+      "scientific": "Antirrhinum majus",
+      "aliases": []
+    },
+    "family": "Wegerichgewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        80
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Erhalten. Hummelblume mit langer Blühzeit."
+  },
+  {
+    "id": "porree",
+    "names": {
+      "de": "Porree",
+      "scientific": "Allium porrum",
+      "aliases": []
+    },
+    "family": "Lauchgewächse",
+    "status": "crop",
+    "lifespan": "biennial",
+    "layers": [
+      "rhizosphere"
+    ],
+    "functions": [
+      "edible-yield",
+      "pest-confusion"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "bulb"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        40,
+        80
+      ],
+      "width": [
+        15,
+        25
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        2,
+        3
+      ],
+      "sowOutdoor": [],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "note": "Winterhart; Standort und Pflanzabstand dokumentieren."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Fotobestimmung Inbox-Import 2026-07-22",
+      "verifiedAt": null
+    },
+    "description": "Erhaltene Nutzpflanze aus dem Bestand. In Mischkultur integrieren."
+  },
+  {
+    "id": "pfirsich",
+    "names": {
+      "de": "Pfirsich",
+      "scientific": "Prunus persica",
+      "aliases": []
+    },
+    "family": "Rosengewächse",
+    "status": "crop",
+    "lifespan": "woody",
+    "layers": [
+      "understory"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage",
+      "habitat"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "woody"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "durchlässig",
+        "warm"
+      ]
+    },
+    "size": {
+      "height": [
+        250,
+        400
+      ],
+      "width": [
+        250,
+        400
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [
+        7,
+        8,
+        9
+      ],
+      "note": "Kräuselkrankheit beachten; geschützter, warmer Standort."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Bestehender Obstbaum in der Kernzone."
+  },
+  {
+    "id": "apfel",
+    "names": {
+      "de": "Apfel",
+      "scientific": "Malus domestica",
+      "aliases": []
+    },
+    "family": "Rosengewächse",
+    "status": "crop",
+    "lifespan": "woody",
+    "layers": [
+      "canopy",
+      "understory"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage",
+      "habitat",
+      "windbreak"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "deep",
+      "architecture": "woody"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        300,
+        600
+      ],
+      "width": [
+        300,
+        500
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [
+        8,
+        9,
+        10
+      ],
+      "note": "Befruchtersorte in der Nähe prüfen."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Bestehender Obstbaum in der Kernzone."
+  },
+  {
+    "id": "zitronenverbene",
+    "names": {
+      "de": "Zitronenverbene",
+      "scientific": "Aloysia citrodora",
+      "aliases": []
+    },
+    "family": "Eisenkrautgewächse",
+    "status": "crop",
+    "lifespan": "woody",
+    "layers": [
+      "shrub"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "medium",
+      "architecture": "woody"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        60,
+        150
+      ],
+      "width": [
+        50,
+        100
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Frostempfindlich – Winterschutz oder Kübelhaltung."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Aromatische Dutt- und Teepflanze."
+  },
+  {
+    "id": "frauenmantel",
+    "names": {
+      "de": "Weicher Frauenmantel",
+      "scientific": "Alchemilla mollis",
+      "aliases": []
+    },
+    "family": "Rosengewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "ground-cover",
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "part-shade",
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "humos"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        50
+      ],
+      "width": [
+        40,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Bodendeckende Staude, robust und pflegeleicht."
+  },
+  {
+    "id": "balkan-storchschnabel",
+    "names": {
+      "de": "Balkan-Storchschnabel",
+      "scientific": "Geranium macrorrhizum",
+      "aliases": []
+    },
+    "family": "Storchschnabelgewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "ground-cover",
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "rhizome"
+    },
+    "site": {
+      "light": [
+        "part-shade",
+        "shade",
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        25,
+        40
+      ],
+      "width": [
+        40,
+        80
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Robuster Bodendecker, auch im Wurzeldruck von Gehölzen."
+  },
+  {
+    "id": "kuckucks-lichtnelke",
+    "names": {
+      "de": "Kuckucks-Lichtnelke",
+      "scientific": "Silene flos-cuculi",
+      "aliases": []
+    },
+    "family": "Nelkengewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "high",
+      "soil": [
+        "feucht"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        80
+      ],
+      "width": [
+        20,
+        30
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Blühstaude für Insekten, mag feuchte Standorte."
+  },
+  {
+    "id": "taglilie",
+    "names": {
+      "de": "Taglilie",
+      "scientific": "Hemerocallis spp.",
+      "aliases": []
+    },
+    "family": "Grasbaumgewächse",
+    "status": "crop",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage",
+      "ground-cover"
+    ],
+    "feeder": "medium",
+    "root": {
+      "depth": "medium",
+      "architecture": "tuber"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "medium",
+      "soil": [
+        "anspruchslos"
+      ]
+    },
+    "size": {
+      "height": [
+        50,
+        100
+      ],
+      "width": [
+        40,
+        70
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [
+        6,
+        7,
+        8
+      ],
+      "note": "Blütenknospen und Blüten essbar."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Mehrjährige, essbare Blütenstaude. Sehr pflegeleicht."
+  },
+  {
+    "id": "lupine",
+    "names": {
+      "de": "Vielblättrige Lupine",
+      "scientific": "Lupinus polyphyllus",
+      "aliases": []
+    },
+    "family": "Hülsenfrüchtler",
+    "status": "wild-manage",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "nitrogen-fixing",
+      "pollinator-forage",
+      "soil-loosening",
+      "biomass"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "deep",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "sandig",
+        "sauer"
+      ]
+    },
+    "size": {
+      "height": [
+        60,
+        150
+      ],
+      "width": [
+        40,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Stickstoffsammler mit tiefer Wurzel. In Deutschland invasiv – Ausbreitung prüfen, Samenstände entfernen."
+  },
+  {
+    "id": "braunelle",
+    "names": {
+      "de": "Großblütige Braunelle",
+      "scientific": "Prunella grandiflora",
+      "aliases": []
+    },
+    "family": "Lippenblütler",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "ground-cover",
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "rhizome"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "low",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        15,
+        30
+      ],
+      "width": [
+        20,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Niedrige, insektenfreundliche Staude für Trittnähe und Wegränder."
+  },
+  {
+    "id": "gold-wolfsmilch",
+    "names": {
+      "de": "Gold-Wolfsmilch",
+      "scientific": "Euphorbia polychroma",
+      "aliases": []
+    },
+    "family": "Wolfsmilchgewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "medium",
+      "architecture": "fibrous"
+    },
+    "site": {
+      "light": [
+        "full-sun",
+        "part-shade"
+      ],
+      "water": "low",
+      "soil": [
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        30,
+        50
+      ],
+      "width": [
+        30,
+        50
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Zier- und Strukturstaude. Milchsaft ist hautreizend – bei Schnitt Handschuhe tragen."
+  },
+  {
+    "id": "meer-leimkraut",
+    "names": {
+      "de": "Meer-Leimkraut",
+      "scientific": "Silene uniflora",
+      "aliases": []
+    },
+    "family": "Nelkengewächse",
+    "status": "wild-beneficial",
+    "lifespan": "perennial",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "ground-cover",
+      "pollinator-forage"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "sandig",
+        "durchlässig"
+      ]
+    },
+    "size": {
+      "height": [
+        10,
+        25
+      ],
+      "width": [
+        20,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [],
+      "plant": [],
+      "harvest": [],
+      "note": ""
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Handskizze Gartenaufnahme, Branch garden-overview",
+      "verifiedAt": null
+    },
+    "description": "Polsterstaude für trockene, sonnige Ränder."
+  },
+  {
+    "id": "thymian",
+    "names": {
+      "de": "Thymian",
+      "scientific": "Thymus vulgaris",
+      "aliases": []
+    },
+    "family": "Lippenblütler",
+    "status": "crop",
+    "lifespan": "woody",
+    "layers": [
+      "groundcover"
+    ],
+    "functions": [
+      "edible-yield",
+      "pollinator-forage",
+      "ground-cover"
+    ],
+    "feeder": "light",
+    "root": {
+      "depth": "shallow",
+      "architecture": "woody"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "low",
+      "soil": [
+        "sandig",
+        "durchlässig",
+        "kalkhaltig"
+      ]
+    },
+    "size": {
+      "height": [
+        15,
+        30
+      ],
+      "width": [
+        20,
+        40
+      ]
+    },
+    "season": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "sowOutdoor": [
+        4,
+        5
+      ],
+      "plant": [],
+      "harvest": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Mehrjährig und winterhart; Staunässe vermeiden."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Mediterraner Halbstrauch. Trockenheitsverträglich und wertvoll für Wildbienen."
+  },
+  {
+    "id": "sonnenblume",
+    "names": {
+      "de": "Sonnenblume",
+      "scientific": "Helianthus annuus",
+      "aliases": []
+    },
+    "family": "Korbblütler",
+    "status": "crop",
+    "lifespan": "annual",
+    "layers": [
+      "herb"
+    ],
+    "functions": [
+      "pollinator-forage",
+      "biomass",
+      "trellis",
+      "habitat",
+      "edible-yield"
+    ],
+    "feeder": "heavy",
+    "root": {
+      "depth": "deep",
+      "architecture": "taproot"
+    },
+    "site": {
+      "light": [
+        "full-sun"
+      ],
+      "water": "medium",
+      "soil": [
+        "nährstoffreich"
+      ]
+    },
+    "size": {
+      "height": [
+        150,
+        300
+      ],
+      "width": [
+        40,
+        60
+      ]
+    },
+    "season": {
+      "sowIndoor": [],
+      "sowOutdoor": [
+        4,
+        5
+      ],
+      "plant": [],
+      "harvest": [
+        8,
+        9,
+        10
+      ],
+      "note": "Samenstände über Winter als Vogelfutter stehen lassen."
+    },
+    "evidence": {
+      "level": "medium",
+      "basis": "Gartenbau-Allgemeinwissen, nicht quellenbelegt",
+      "verifiedAt": null
+    },
+    "description": "Sorte Herbstschönheit aus dem Saatgutbestand. Rankhilfe, Windschutz und Insektenweide."
+  }
+]

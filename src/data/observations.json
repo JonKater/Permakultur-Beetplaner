@@ -1,0 +1,389 @@
+[
+  {
+    "id": "obs-pfirsich",
+    "plantId": "pfirsich",
+    "label": "Pfirsich",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 2.16,
+      "yMeters": 14.08
+    },
+    "decision": "keep",
+    "reason": "Bestehender Obstbaum, Ertragsträger und Strukturgeber.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-apfel",
+    "plantId": "apfel",
+    "label": "Apfel",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 5.52,
+      "yMeters": 16.01
+    },
+    "decision": "keep",
+    "reason": "Bestehender Obstbaum, Kronenschicht der Kernzone.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-zitronenverbene",
+    "plantId": "zitronenverbene",
+    "label": "Zitronenverbene",
+    "zone": "randzone",
+    "position": {
+      "xMeters": 1.6,
+      "yMeters": 8.56
+    },
+    "decision": "keep",
+    "reason": "Aromatische Teepflanze, frostempfindlich – Winterschutz einplanen.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-frauenmantel",
+    "plantId": "frauenmantel",
+    "label": "Weicher Frauenmantel",
+    "zone": "randzone",
+    "position": {
+      "xMeters": 2.88,
+      "yMeters": 9.66
+    },
+    "decision": "keep",
+    "reason": "Bodendeckende Staude, erfüllt Bodenbedeckungsfunktion.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-storchschnabel",
+    "plantId": "balkan-storchschnabel",
+    "label": "Balkan-Storchschnabel",
+    "zone": "randzone",
+    "position": {
+      "xMeters": 4.24,
+      "yMeters": 8.28
+    },
+    "decision": "keep",
+    "reason": "Robuster Bodendecker, pflegearm.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-lichtnelke",
+    "plantId": "kuckucks-lichtnelke",
+    "label": "Kuckucks-Lichtnelke",
+    "zone": "randzone",
+    "position": {
+      "xMeters": 5.76,
+      "yMeters": 9.94
+    },
+    "decision": "keep",
+    "reason": "Blühstaude für Insekten.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-taglilie",
+    "plantId": "taglilie",
+    "label": "Taglilie",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 6.56,
+      "yMeters": 13.52
+    },
+    "decision": "keep",
+    "reason": "Mehrjährig und essbar, passt zum Waldgarten-Ziel.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-berufkraut",
+    "plantId": "kanadisches-berufkraut",
+    "label": "Kanadisches Berufkraut",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 1.44,
+      "yMeters": 19.04
+    },
+    "decision": "limit",
+    "reason": "Spontanvegetation mit starker Aussamung. Vor Samenreife abschneiden.",
+    "confidence": "high",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-lupine",
+    "plantId": "lupine",
+    "label": "Vielblättrige Lupine",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 3.04,
+      "yMeters": 19.87
+    },
+    "decision": "observe",
+    "reason": "Stickstoffsammler, aber in Deutschland invasiv. Ausbreitung beobachten, Samenstände entfernen.",
+    "confidence": "medium",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-braunelle",
+    "plantId": "braunelle",
+    "label": "Großblütige Braunelle",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 4.88,
+      "yMeters": 18.77
+    },
+    "decision": "keep",
+    "reason": "Niedrige, insektenfreundliche Staude.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-wolfsmilch",
+    "plantId": "gold-wolfsmilch",
+    "label": "Gold-Wolfsmilch",
+    "zone": "kernzone",
+    "position": {
+      "xMeters": 6.24,
+      "yMeters": 20.15
+    },
+    "decision": "keep",
+    "reason": "Strukturstaude. Milchsaft reizend – beim Schnitt Handschuhe.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-leimkraut",
+    "plantId": "meer-leimkraut",
+    "label": "Meer-Leimkraut",
+    "zone": "teichzone",
+    "position": {
+      "xMeters": 2.8,
+      "yMeters": 24.01
+    },
+    "decision": "keep",
+    "reason": "Bestätigter Bestand aus der Skizzenlegende.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-goldrute",
+    "plantId": "kanadische-goldrute",
+    "label": "Kanadische Goldrute",
+    "zone": null,
+    "position": null,
+    "decision": "limit",
+    "reason": "Stark ausbreitungsfähig über Rhizome. Insektenwert gegen Ausbreitungsrisiko abwägen.",
+    "confidence": "high",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-brennnessel",
+    "plantId": "brennnessel",
+    "label": "Brennnessel",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Teilbestände für Biodiversität und Biomasse erhalten, Überschuss kontrollieren.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-ampfer",
+    "plantId": "ampfer",
+    "label": "Ampfer",
+    "zone": null,
+    "position": null,
+    "decision": "limit",
+    "reason": "Samenbildung verhindern; Wurzelstrategie beachten, treibt aus Wurzelresten neu aus.",
+    "confidence": "medium",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-distel",
+    "plantId": "distel",
+    "label": "Disteln",
+    "zone": null,
+    "position": null,
+    "decision": "limit",
+    "reason": "Vor Samenreife reduzieren; einzelne ökologische Funktionen berücksichtigen.",
+    "confidence": "medium",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-nachtschatten",
+    "plantId": "nachtschatten-unbestimmt",
+    "label": "Nachtschatten mit Beeren",
+    "zone": null,
+    "position": null,
+    "decision": "remove",
+    "reason": "Potenziell giftig, Bestimmung unsicher. Nicht verzehren, vorsichtig entfernen und exakt bestimmen.",
+    "confidence": "low",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-senf",
+    "plantId": "weisser-senf",
+    "label": "Weißer Senf",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Gründüngung. Vor Samenreife schneiden, sofern keine Selbstaussaat gewünscht ist.",
+    "confidence": "high",
+    "seedRisk": true,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-phacelia",
+    "plantId": "phacelia",
+    "label": "Phacelia",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Gezielt als Blüh- und Bodenpflanze einsetzen.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-rotklee",
+    "plantId": "rotklee",
+    "label": "Rotklee",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Als Bodenbedecker und Stickstoffsammler nutzen.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-rudbeckie",
+    "plantId": "rudbeckie",
+    "label": "Rudbeckie",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Als Zier- und Insektenpflanze erhalten.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-loewenmaeulchen",
+    "plantId": "loewenmaeulchen",
+    "label": "Löwenmäulchen",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Erhalten.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-mangold-foto",
+    "plantId": "mangold",
+    "label": "Mangold (Fotoidentifikation)",
+    "zone": null,
+    "position": null,
+    "decision": "observe",
+    "reason": "Mögliche Fotoidentifikation. Vor Nutzung sicher bestimmen.",
+    "confidence": "low",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-porree",
+    "plantId": "porree",
+    "label": "Porree",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Erhaltene Nutzpflanze. In Mischkultur integrieren, Standort und Pflanzabstand dokumentieren.",
+    "confidence": "medium",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-mais",
+    "plantId": "mais",
+    "label": "Mais, zwei erhaltene Pflanzen",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Sonnig, nährstoffreich und windgeschützt. Windbestäubung bei nur zwei Pflanzen kritisch.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-tomate",
+    "plantId": "tomate",
+    "label": "Tomate, bereits gepflanzt",
+    "zone": null,
+    "position": null,
+    "decision": "keep",
+    "reason": "Sonnen-, Regen-, Luft- und Abstandssituation als reale Standortdaten erfassen.",
+    "confidence": "high",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  },
+  {
+    "id": "obs-wasserpflanze",
+    "plantId": null,
+    "label": "Wasserpflanzen, mögliche Wasserlilien",
+    "zone": "teichzone",
+    "position": null,
+    "decision": "observe",
+    "reason": "Artbestimmung anhand von Blüte, Blattansatz und Wuchsform nachholen.",
+    "confidence": "low",
+    "seedRisk": false,
+    "observedAt": "2026-07-22",
+    "photos": []
+  }
+]

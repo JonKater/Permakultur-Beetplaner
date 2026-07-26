@@ -1,22 +1,14 @@
-export type PlantId =
-  | "tomate"
-  | "basilikum"
-  | "moehren"
-  | "zwiebeln"
-  | "bohnen"
-  | "kuerbis"
-  | "zucchini"
-  | "rote_bete"
-  | "kartoffeln"
-  | "mangold"
-  | "salat"
-  | "radieschen"
-  | "mais"
-  | "knoblauch"
-  | "erdbeeren"
-  | "gurken"
-  | "dill"
-  | "borretsch";
+/**
+ * @deprecated Übergangsschicht für die bestehende Oberfläche.
+ *
+ * Das verbindliche Domänenmodell liegt in `src/domain/schema.ts`.
+ * Diese Datei bildet nur noch die alten Formen ab, damit `App.tsx` beim
+ * Datenmodell-Umbau weitgehend unverändert bleiben konnte. Sie entfällt mit dem
+ * UI-Refactor (siehe docs/adr/0001).
+ */
+
+/** Früher ein hartcodierter Union-Typ, jetzt ein freier Slug. */
+export type PlantId = string;
 
 export type Polarity = "gut" | "neutral" | "unguenstig";
 

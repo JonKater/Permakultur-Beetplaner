@@ -1,0 +1,591 @@
+[
+  {
+    "a": "tomate",
+    "b": "basilikum",
+    "polarity": "good",
+    "tags": [
+      "Duftverwirrung",
+      "Bestäubung",
+      "Platznutzung"
+    ],
+    "rationale": "Klassische Mischkultur: beide mögen denselben warmen Standort, Basilikum lockt Nützlinge an.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "moehren",
+    "b": "zwiebeln",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Zwiebelduft verwirrt die Möhrenfliege, Möhrenduft die Zwiebelfliege.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "moehren",
+    "b": "knoblauch",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Wie Zwiebeln wirkt Knoblauch geruchlich abschreckend auf Möhrenfliegen.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "moehren",
+    "b": "dill",
+    "polarity": "avoid",
+    "tags": [
+      "Familienkonflikt"
+    ],
+    "rationale": "Beide gehören zu den Doldenblütlern und fördern ähnliche Probleme.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "bohnen",
+    "b": "mais",
+    "polarity": "good",
+    "tags": [
+      "Stickstoffbindung",
+      "Rankhilfe"
+    ],
+    "rationale": "Drei Schwestern: Bohnen düngen mit Stickstoff, Mais dient als Rankhilfe.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "bohnen",
+    "b": "kuerbis",
+    "polarity": "good",
+    "tags": [
+      "Stickstoffbindung"
+    ],
+    "rationale": "Kürbis beschattet den Boden, Bohnen reichern Stickstoff an.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "mais",
+    "b": "kuerbis",
+    "polarity": "good",
+    "tags": [
+      "Bodenbedeckung"
+    ],
+    "rationale": "Kürbis bedeckt den Boden unter dem Mais und reduziert Verdunstung.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "bohnen",
+    "b": "zwiebeln",
+    "polarity": "avoid",
+    "tags": [
+      "Konkurrenz"
+    ],
+    "rationale": "Lauchgewächse hemmen erfahrungsgemäß die Stickstoffbindung der Bohnen.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "bohnen",
+    "b": "knoblauch",
+    "polarity": "avoid",
+    "tags": [
+      "Konkurrenz"
+    ],
+    "rationale": "Knoblauch stört wie andere Lauchgewächse Bohnen.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "mais",
+    "polarity": "avoid",
+    "tags": [
+      "Konkurrenz"
+    ],
+    "rationale": "Beide sind starkzehrend und konkurrieren in kleinen Beeten stark.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "gurken",
+    "polarity": "avoid",
+    "tags": [
+      "Pilzdruck"
+    ],
+    "rationale": "Tomaten mögen luftigeres Klima, Gurken feucht-warm; gemeinsam steigt der Pilzdruck.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "gurken",
+    "b": "dill",
+    "polarity": "good",
+    "tags": [
+      "Bestäubung"
+    ],
+    "rationale": "Dill lockt Nützlinge wie Schwebfliegen an.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "gurken",
+    "b": "borretsch",
+    "polarity": "good",
+    "tags": [
+      "Bestäubung"
+    ],
+    "rationale": "Borretsch verbessert die Bestäubung der Gurkenblüten.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "gurken",
+    "b": "zwiebeln",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Zwiebelduft hält einige Blattläuse und Käfer fern.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "erdbeeren",
+    "b": "knoblauch",
+    "polarity": "good",
+    "tags": [
+      "Pilzdruck"
+    ],
+    "rationale": "Knoblauch wirkt antimykotisch und vermindert Pilzdruck rund um Erdbeeren.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "erdbeeren",
+    "b": "zwiebeln",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Zwiebeln halten manche Schädlinge fern und stören Erdbeeren kaum.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "erdbeeren",
+    "b": "bohnen",
+    "polarity": "good",
+    "tags": [
+      "Stickstoffbindung"
+    ],
+    "rationale": "Buschbohnen versorgen Erdbeeren beiläufig mit Stickstoff.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "erdbeeren",
+    "b": "borretsch",
+    "polarity": "good",
+    "tags": [
+      "Bestäubung"
+    ],
+    "rationale": "Borretsch lockt Bestäuber an und steigert tendenziell den Fruchtansatz.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "moehren",
+    "polarity": "good",
+    "tags": [
+      "Platznutzung"
+    ],
+    "rationale": "Möhren nutzen den Wurzelraum unter Tomaten ohne viel Konkurrenz oben.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "knoblauch",
+    "polarity": "good",
+    "tags": [
+      "Pilzdruck"
+    ],
+    "rationale": "Knoblauch reduziert pilzliche Probleme und hält einige Insekten von Tomaten fern.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "zwiebeln",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Zwiebeln passen geruchlich gut zu Tomaten und nutzen den unteren Raum.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "bohnen",
+    "polarity": "good",
+    "tags": [
+      "Stickstoffbindung"
+    ],
+    "rationale": "Buschbohnen liefern Stickstoff und konkurrieren wenig mit Tomaten in der Höhe.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "kuerbis",
+    "b": "borretsch",
+    "polarity": "good",
+    "tags": [
+      "Bestäubung"
+    ],
+    "rationale": "Borretsch lockt Bestäuber – wichtig, weil Kürbisblüten nur kurz offen sind.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "bohnen",
+    "b": "zucchini",
+    "polarity": "good",
+    "tags": [
+      "Stickstoffbindung"
+    ],
+    "rationale": "Buschbohnen liefern Stickstoff, Zucchini nutzt den Bodenraum mit großen Blättern.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "mais",
+    "b": "zucchini",
+    "polarity": "good",
+    "tags": [
+      "Bodenbedeckung"
+    ],
+    "rationale": "Zucchini beschattet den Boden zwischen Maispflanzen und reduziert Verdunstung.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "kartoffeln",
+    "polarity": "avoid",
+    "tags": [
+      "Familienkonflikt",
+      "Pilzdruck"
+    ],
+    "rationale": "Beide sind Nachtschattengewächse und können Kraut- und Braunfäule begünstigen.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "kartoffeln",
+    "b": "kuerbis",
+    "polarity": "avoid",
+    "tags": [
+      "Konkurrenz"
+    ],
+    "rationale": "Beide brauchen viel Platz und Nährstoffe; Kürbisranken erschweren das Anhäufeln der Kartoffeln.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "kartoffeln",
+    "b": "zucchini",
+    "polarity": "avoid",
+    "tags": [
+      "Konkurrenz"
+    ],
+    "rationale": "Beide sind starkzehrend und konkurrieren in kleinen Beeten um Wasser und Nährstoffe.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "erdbeeren",
+    "b": "salat",
+    "polarity": "good",
+    "tags": [
+      "Platznutzung"
+    ],
+    "rationale": "Salate nutzen freie Flächen zwischen Erdbeeren und sind geerntet, bevor Erdbeeren viel Raum brauchen.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "erdbeeren",
+    "b": "radieschen",
+    "polarity": "good",
+    "tags": [
+      "Platznutzung"
+    ],
+    "rationale": "Radieschen sind schnell geerntet und passen gut in Lücken zwischen Erdbeeren.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "tomate",
+    "b": "salat",
+    "polarity": "good",
+    "tags": [
+      "Platznutzung"
+    ],
+    "rationale": "Salat nutzt den Fußraum junger Tomaten und ist meist geerntet, bevor Tomaten breit werden.",
+    "source": {
+      "type": "experience",
+      "ref": null
+    }
+  },
+  {
+    "a": "moehren",
+    "b": "radieschen",
+    "polarity": "good",
+    "tags": [
+      "Lückenfüller"
+    ],
+    "rationale": "Radieschen markieren die Reihe und sind geerntet, bevor Möhren viel Platz brauchen.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "moehren",
+    "b": "salat",
+    "polarity": "good",
+    "tags": [
+      "Platznutzung"
+    ],
+    "rationale": "Salat bedeckt den Boden flach, Möhren nutzen den tieferen Wurzelraum.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "zwiebeln",
+    "b": "rote-bete",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Zwiebeln stören viele Schädlinge und konkurrieren nur moderat mit Roter Bete.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "knoblauch",
+    "b": "rote-bete",
+    "polarity": "good",
+    "tags": [
+      "Schädlingsabwehr"
+    ],
+    "rationale": "Knoblauchduft kann Schädlinge verwirren und passt platzsparend neben Rote Bete.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "mangold",
+    "b": "salat",
+    "polarity": "good",
+    "tags": [
+      "Mehrfachernte"
+    ],
+    "rationale": "Salat schließt frühe Lücken, während Mangold später groß wird und lange nachtreibt.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "mangold",
+    "b": "radieschen",
+    "polarity": "good",
+    "tags": [
+      "Lückenfüller"
+    ],
+    "rationale": "Radieschen sind geerntet, bevor Mangold seine volle Blattmasse bildet.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "rote-bete",
+    "b": "salat",
+    "polarity": "good",
+    "tags": [
+      "Platznutzung"
+    ],
+    "rationale": "Salat nutzt den oberen Raum früh, Rote Bete entwickelt darunter ihre Knolle.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "rote-bete",
+    "b": "radieschen",
+    "polarity": "neutral",
+    "tags": [
+      "Schnellkultur"
+    ],
+    "rationale": "Radieschen sind kurz im Beet; mit genug Abstand entsteht kaum Konkurrenz.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "salat",
+    "b": "radieschen",
+    "polarity": "good",
+    "tags": [
+      "Schnellkultur"
+    ],
+    "rationale": "Beide wachsen schnell und eignen sich für gestaffelte Sätze in Beetlücken.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "zucchini",
+    "b": "borretsch",
+    "polarity": "good",
+    "tags": [
+      "Bestäubung"
+    ],
+    "rationale": "Borretsch lockt Bestäuber an, was den Fruchtansatz von Zucchini verbessern kann.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "basilikum",
+    "b": "gurken",
+    "polarity": "neutral",
+    "tags": [],
+    "rationale": "Keine starke Wechselwirkung dokumentiert – beide brauchen Wärme.",
+    "source": {
+      "type": "assumption",
+      "ref": null
+    }
+  },
+  {
+    "a": "weisser-senf",
+    "b": "radieschen",
+    "polarity": "avoid",
+    "tags": [
+      "Familienkonflikt"
+    ],
+    "rationale": "Beide sind Kreuzblütler; aufeinanderfolgender Anbau erhöht das Risiko für Kohlhernie.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "phacelia",
+    "b": "tomate",
+    "polarity": "good",
+    "tags": [
+      "Bestäubung",
+      "Fruchtfolge"
+    ],
+    "rationale": "Phacelia ist mit keiner Gemüsefamilie verwandt und lockt Bestäuber an.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  },
+  {
+    "a": "rotklee",
+    "b": "kuerbis",
+    "polarity": "good",
+    "tags": [
+      "Stickstoffbindung",
+      "Bodenbedeckung"
+    ],
+    "rationale": "Rotklee bindet Stickstoff für den starkzehrenden Kürbis und hält den Boden bedeckt.",
+    "source": {
+      "type": "literature",
+      "ref": "Mischkultur-Standardliteratur DACH"
+    }
+  }
+]

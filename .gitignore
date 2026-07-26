@@ -3,3 +3,6 @@ dist/
 .vite/
 *.local
 npm-debug.log*
+
+# Test- und Build-Artefakte
+coverage/
